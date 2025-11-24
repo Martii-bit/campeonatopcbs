@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pt-PT">
+<head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Admin — Campeonato</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="styles.css"></head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <a class="brand" href="index.html"><span class="logo">CB</span><span style="margin-left:8px">Campeonato</span></a>
+      <nav class="nav-links" aria-label="main navigation">
+        <a href="predictions.html">Predictions</a>
+        <a href="leaderboard.html">Leaderboard</a>
+        <a href="rewards.html">Rewards</a>
+        <a href="rules.html">Rules</a>
+        <a href="admin.html" class="active">Admin</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main container">
+    <h2>Admin Panel</h2>
+
+    <section class="card">
+      <h3>Config</h3>
+      <label>Moedas iniciais: <input id="cfg-coins" type="number"></label><br>
+      <label>Gemas iniciais: <input id="cfg-gems" type="number"></label><br>
+      <label>Custo por aposta: <input id="cfg-betcost" type="number"></label><br>
+      <div style="margin-top:10px">
+        <button class="btn btn-primary" id="save-config">Salvar Config</button>
+        <button class="btn" id="reset-data">Resetar Dados</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h3>Adicionar Partida</h3>
+      <label>Equipa A: <input id="m-team-a" type="text"></label><br>
+      <label>Equipa B: <input id="m-team-b" type="text"></label><br>
+      <label>Starts (timestamp ms): <input id="m-starts" type="number"></label><br>
+      <label>Odd A: <input id="m-odd-a" type="number" step="0.1"></label><br>
+      <label>Odd B: <input id="m-odd-b" type="number" step="0.1"></label><br>
+      <button class="btn btn-primary" id="add-match">Adicionar</button>
+    </section>
+
+    <section class="card">
+      <h3>Adicionar Recompensa</h3>
+      <label>Nome: <input id="r-name" type="text"></label><br>
+      <label>Custo Gems: <input id="r-gems" type="number"></label><br>
+      <label>Custo Coins: <input id="r-coins" type="number"></label><br>
+      <label>Stock: <input id="r-stock" type="number"></label><br>
+      <button class="btn btn-primary" id="add-reward">Adicionar Recompensa</button>
+    </section>
+
+  </main>
+
+<script src="admin.js" defer></script>
+</body>
+</html>
